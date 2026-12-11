@@ -19,15 +19,15 @@ const title = {
 
 const professionalExperience = [
   {
-    role: "RPA Developer Intern",
+    role: "AI & Automation Engineer Intern",
     company: "PT Astra Daihatsu Motor",
     period: "March 2026 — Present",
     location: "North Jakarta, Jakarta · On-site",
     points: [
-      "Developed and delivered 20+ end-to-end RPA projects using Python, with selected solutions integrating Microsoft Power Automate; conducted User Requirement gathering and User Acceptance Testing (UAT), reducing average manual work hours by 90%.",
-      "Resolved major bugs in existing RPA solutions, improving processing stability, reducing execution time and manual work hours, and ensuring reliable laptop performance during automation runs.",
-      "Entrusted to lead 5 RPA Workshops for ADM employees within a 3-month internship, delivering hands-on training on Python-based RPA development for Email, Excel, SAP, and Website automation.",
-      "Served as the Project Progress PIC for the department, monitoring mandays, project requirements, and deliverables for reporting to the BR team; ensured timely responses and rapid issue resolution while maintaining stable project progress throughout the current Fiscal Year.",
+  "Delivered end-to-end AI and Machine Learning solutions for inventory management, including Part Availability Forecasting, Part Criticality Level Classification, and Part Overstock Prediction. Conducted Exploratory Data Analysis (EDA), data preprocessing, feature engineering, model development, and performance evaluation to deliver reliable predictions aligned with business requirements.",
+  "Developed and delivered 20+ end-to-end RPA solutions using Python, with selected implementations integrating Microsoft Power Automate. Managed the development lifecycle, including User Requirement gathering, solution development, testing, User Acceptance Testing (UAT), and Go-Live implementation, achieving approximately 90% reduction in average manual processing hours.",
+  "Troubleshot and resolved critical issues in existing RPA solutions, improving execution stability, optimizing processing time, reducing manual intervention, and ensuring reliable automation performance. Also developed web-based monitoring and validation tools to support RPA operations across ADM.",
+  "Led 5 RPA workshops within a 3-month internship, delivering hands-on training to ADM employees on Python-based automation for Email, Excel, SAP, and Website processes. Additionally, served as the department's Project Progress PIC, monitoring project man-days, requirements, deliverables, and resource utilization while coordinating progress updates and issue resolution with the BR team."
     ],
     tags: ["Python", "Power Automate", "Project Analysis", "Excel", "BRD" ,"UAT"],
   }
