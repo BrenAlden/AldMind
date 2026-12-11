@@ -29,7 +29,7 @@ const professionalExperience = [
   "Troubleshot and resolved critical issues in existing RPA solutions, improving execution stability, optimizing processing time, reducing manual intervention, and ensuring reliable automation performance. Also developed web-based monitoring and validation tools to support RPA operations across ADM.",
   "Led 5 RPA workshops within a 3-month internship, delivering hands-on training to ADM employees on Python-based automation for Email, Excel, SAP, and Website processes. Additionally, served as the department's Project Progress PIC, monitoring project man-days, requirements, deliverables, and resource utilization while coordinating progress updates and issue resolution with the BR team."
     ],
-    tags: ["Python", "Power Automate", "Project Analysis", "Excel", "BRD" ,"UAT"],
+    tags: ["Machine Learning", "AI", "Python", "Power Automate", "Project Analysis", "Excel", "BRD" ,"UAT"],
   }
 ];
 
